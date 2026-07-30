@@ -1,0 +1,1 @@
+ALTER TABLE tasks ADD CONSTRAINT tasks_tags_length_check CHECK (cardinality(tags) BETWEEN 1 AND 5);
